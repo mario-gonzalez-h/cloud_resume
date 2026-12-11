@@ -4,5 +4,165 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Mario Gonzalez's Resume</title>
+  <style>
+    body { max-width: 52rem; margin: auto; padding: 1.5rem; font-family: Calibri, sans-serif; }
+    header, h2 { text-align: center; }
+    h1, h2, h3 { font-size: 1.1rem; }
+    h1 { border-bottom: 1px solid; padding-bottom: 0.5rem; }
+    h3 { grid-column: 1; }
+    .info p { grid-column: 1; }
+    h3, p { margin: 0; }
+    .item { display: grid; grid-template-columns: 1fr auto; column-gap: 1rem; margin-bottom: 1rem; }
+    .info { display: contents; }
+    .details { grid-column: 2; grid-row: 1 / span 2; }
+    ul { grid-column: 1 / -1; margin: 0.25rem 0; }
+    .details { text-align: right; }
+  </style>
 </head>
+<body>
+  <main>
+    <header>
+      <h1>Mario Gonzalez</h1>
+      <p>
+        Dallas, Texas &bull;
+        <a href="mailto:gonzalez.h.mario.a@gmail.com">gonzalez.h.mario.a@gmail.com</a> &bull;
+        <a href="https://linkedin.com/in/mario-gonzalez-h">linkedin.com/in/mariogonzalezh</a> &bull;
+        <a href="https://github.com/mario-gonzalez-h">github.com/mariogonzalezh</a>
+      </p>
+    </header>
+
+    <article>
+      <section class="experience">
+        <h2>Work Experience</h2>
+        <div class="items">
+          <div class="item">
+            <div class="info">
+              <h3>Accenture</h3>
+              <p><strong>Analyst, Application Developer</strong>, Fortune 50 U.S. Telecommunication Company</p>
+              <ul>
+                <li>Promoted to Analyst following successful progression through 3 roles in Accenture’s Application Development career path: Apprentice, Associate, and Analyst</li>
+                <li>Modernized 4 enterprise Java microservices through upgrades to Java 21, Spring Boot 4, Spring Framework 7, Tomcat, Maven dependencies, and container base images, improving application security, maintainability, and long term support</li>
+                <li>Implemented Trivy security scanning in Jenkins CI/CD pipelines and remediated 250+ high and critical severity findings through dependency and base image upgrades, achieving 100% compliance on high risk findings while building and troubleshooting Docker images using GitHub, Maven, and Linux</li>
+                <li>Supported application retirement by shutting down servers and developing SQL queries to extract and validate customer and network data, including connections, circuits, VLANs, subnets, firewalls, services, and IP allocations for downstream operational use</li>
+                <li>Investigated integration, data synchronization, authentication, and service communication failures across MTIPS microservices using application logs, REST API responses, SQL queries, Docker behavior, and source code analysis</li>
+              </ul>
+            </div><!-- info -->
+            <div class="details">
+              <div class="location">Dallas, Texas</div>
+              <div class="duration">June 2026 – Present</div>
+            </div><!-- details -->
+          </div><!-- item -->
+          <div class="item">
+            <div class="info">
+              <h3>Accenture</h3>
+              <p><strong>Associate, Application Developer</strong>, Fortune 50 U.S. Telecommunication Company</p>
+              <ul>
+                <li>Remediated 18 Spring Framework vulnerabilities, performed Spring Boot and Spring Framework upgrades, and executed a Tomcat to Undertow migration while completing MechID credential updates to improve application security and reliability</li>
+                <li>Remediated 100+ MySQL CIS Benchmark security controls across multiple environments, achieving 100% compliance on high risk findings and supporting a database upgrade from MySQL 8.0 to 8.4 LTS</li>
+                <li>Updated SSL/TLS certificates and Java truststores, and resolved SSO authentication failures and backend outages involving HAProxy through cross service log analysis</li>
+                <li>Received Accenture’s FY26 Q3 EDGE Award in recognition of professional contributions and performance</li>
+              </ul>
+            </div><!-- info -->
+            <div class="details">
+              <div class="location">Dallas, Texas</div>
+              <div class="duration">July 2025 – May 2026</div>
+            </div><!-- details -->
+          </div><!-- item -->
+          <div class="item">
+            <div class="info">
+              <h3>Accenture</h3>
+              <p><strong>Apprentice, Application Developer</strong>, Fortune 50 U.S. Telecommunication Company</p>
+              <ul>
+                <li>Contributed to enterprise application enhancements by resolving defects and supporting business and technical requirements, while maintaining application environments through system validation, troubleshooting, and documentation updates</li>
+                <li>Participated in vulnerability remediation, security patching, testing, and deployment activities with senior engineers, supporting Docker based microservices across distributed application environments</li>
+                <li>Developed system and database flow diagrams to improve architecture visibility, streamline onboarding, and enhance knowledge sharing across development and support teams</li>
+              </ul>
+            </div><!-- info -->
+            <div class="details">
+              <div class="location">Dallas, Texas</div>
+              <div class="duration">July 2024 – June 2025</div>
+            </div><!-- details -->
+          </div><!-- item -->
+          <div class="item">
+            <div class="info">
+              <h3>Year Up United</h3>
+              <p><strong>Software Developer Trainee</strong>, Software Developer Training Program</p>
+              <ul>
+                <li>Completed a 12-week Java application development program, building project-based solutions modeled after financial-services use cases, with emphasis on programming fundamentals, application architecture, databases, and systems design</li>
+                <li>Developed and tested Java applications applying object-oriented principles, data handling, QA/testing practices, and secure coding concepts, while strengthening professional skills through workplace readiness and collaborative development</li>
+              </ul>
+            </div><!-- info -->
+            <div class="details">
+              <div class="location">Dallas, Texas</div>
+              <div class="duration">March 2024 – July 2024</div>
+            </div><!-- details -->
+          </div><!-- item -->
+          <div class="item">
+            <div class="info">
+              <h3>Nucamp</h3>
+              <p><strong>Software Developer Trainee</strong>, Software Developer Training Program</p>
+              <ul>
+                <li>Designed and built backend applications using Python, Flask, PostgreSQL, and Docker, implementing RESTful APIs, CRUD operations, schema design, and data migrations in project-based environments</li>
+                <li>Delivered end-to-end projects with cloud deployment (AWS, Google Cloud, Azure), CI/CD workflows, and automated testing, applying DevOps and production-style engineering practices</li>
+              </ul>
+            </div><!-- info -->
+            <div class="details">
+              <div class="location">Dallas, Texas</div>
+              <div class="duration">November 2023 – February 2024</div>
+            </div><!-- details -->
+          </div><!-- item -->
+          <div class="item">
+            <div class="info">
+              <h3>Correlation One</h3>
+              <p><strong>Software Developer Trainee</strong>, Software Developer Training Program</p>
+              <ul>
+                <li>Built responsive, user-centric web applications using HTML, CSS, JavaScript, and modern frontend frameworks, translating business requirements into functional UI features</li>
+                <li>Developed a capstone project integrating the Google Maps API, consuming external APIs to display dynamic, location-based data and enhance real-world usability</li>
+              </ul>
+            </div><!-- info -->
+            <div class="details">
+              <div class="location">Dallas, Texas</div>
+              <div class="duration">July 2023 – November 2023</div>
+            </div><!-- details -->
+          </div><!-- item -->
+        </div><!-- items -->
+      </section>
+
+      <section class="education">
+        <h2>Education &amp; Certifications</h2>
+        <div class="items">
+          <div class="item">
+            <div class="info">
+              <h3>Dallas College</h3>
+              <p>Computer Science</p>
+            </div><!-- info -->
+            <div class="details">
+              <div class="location">Dallas, Texas</div>
+              <div class="duration">2022 – 2024</div>
+            </div><!-- details -->
+          </div><!-- item -->
+          <div class="item">
+            <div class="info">
+              <h3>City Colleges of Chicago</h3>
+              <p>General Education</p>
+            </div><!-- info -->
+            <div class="details">
+              <div class="location">Chicago, Illinois</div>
+              <div class="duration">2016 – 2018</div>
+            </div><!-- details -->
+          </div><!-- item -->
+        </div><!-- items -->
+        <p><strong>Certifications:</strong> AWS Certified Cloud Practitioner &bull; AWS Certified AI Practitioner &bull; Databricks Generative AI Engineer Associate &bull; GitHub Copilot</p>
+      </section>
+
+      <section class="skills">
+        <h2>Technologies &amp; Languages</h2>
+        <p><strong>Programming Languages:</strong> Java, JavaScript, Python</p>
+        <p><strong>Frameworks &amp; Tools:</strong> Spring Boot, React, Flask, Bootstrap, Docker, Jenkins, GitHub, Visual Studio Code, Terraform</p>
+        <p><strong>Technologies:</strong> REST APIs, JSON, SQL, MySQL, SSL/TLS Certificates, Linux, AWS</p>
+        <p><strong>Other:</strong> HTML, CSS, WordPress, Spanish (Native), English (Professional)</p>
+      </section>
+    </article>
+  </main>
+</body>
 </html>
